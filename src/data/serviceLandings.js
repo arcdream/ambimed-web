@@ -63,7 +63,6 @@ export const serviceLandings = [
     ],
     faqs: [
       { q: 'Are your caregivers verified?', a: 'Yes. Every Ambimed caregiver undergoes background verification, identity checks, and skills assessment before joining our network.' },
-      { q: 'Can I hire a caregiver for a few hours or full-time?', a: 'Absolutely. We offer flexible plans — hourly, daily, or monthly shifts based on your needs.' },
       { q: 'How much does caregiver service cost?', a: 'Pricing depends on shift type and duration. View live rates on our pricing section or book online for a personalized estimate.' },
       { q: 'What if I am not satisfied with the caregiver?', a: 'Contact our care team. We provide quick replacements at no extra hassle to ensure continuity of care.' },
       { q: 'Which cities do you serve?', a: 'Ambimed operates in Delhi, Bengaluru, Mumbai, Kolkata, and 8+ other cities across India.' },
@@ -185,7 +184,7 @@ export const serviceLandings = [
         { title: 'Share Medical Needs', description: 'Tell us about the patient\'s condition, prescriptions, and care requirements.' },
         { title: 'Care Plan & Matching', description: 'Our team assigns a nurse with the right skills for your situation.' },
         { title: 'Nursing Begins', description: 'Your nurse arrives on schedule and follows a structured care protocol.' },
-        { title: 'Continuous Coordination', description: 'We coordinate with doctors, handle replacements, and keep family informed.' },
+        { title: 'Continuous Coordination', description: 'We handle replacements, and keep family informed.' },
       ],
     },
     testimonials: [
@@ -198,7 +197,7 @@ export const serviceLandings = [
       { q: 'Can I get a 24-hour nurse at home?', a: 'Yes. We offer 12-hour and 24-hour shift options depending on medical needs and availability in your city.' },
       { q: 'Do nurses handle emergency situations?', a: 'Nurses follow clinical protocols and escalate emergencies to family and medical contacts. For life-threatening emergencies, call emergency services.' },
       { q: 'How is nursing care priced?', a: 'Rates depend on shift duration and care complexity. See our live pricing section or get an estimate when you book online.' },
-      { q: 'Can the nurse coordinate with our doctor?', a: 'Yes. Nurses document care and can follow physician instructions provided by your family or hospital.' },
+      { q: 'Are your nurses trained and police-verified?', a: 'Yes. Every Ambimed nurse completes professional training and mandatory police verification before they are assigned to home visits.' },
     ],
   },
   {
