@@ -20,8 +20,9 @@
   background: #fafbfc;
   border: none;
   font-family: inherit;
-  font-size: 0.95rem;
+  font-size: var(--text-body-sm);
   font-weight: 600;
+  line-height: 1.45;
   color: var(--color-deep);
   text-align: left;
   cursor: pointer;
@@ -41,7 +42,7 @@
 .faq-answer {
   padding: 0 1.25rem 1rem;
   margin: 0;
-  font-size: 0.9rem;
-  color: rgba(29, 61, 114, 0.75);
-  line-height: 1.65;
+  font-size: var(--text-body-sm);
+  line-height: var(--text-body-line);
+  color: var(--text-body);
 }

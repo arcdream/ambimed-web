@@ -15,7 +15,9 @@
 .services-status {
   margin: 0 0 1.5rem;
   text-align: center;
-  color: #475569;
+  font-size: var(--text-body-sm);
+  line-height: var(--text-body-line);
+  color: var(--text-muted);
 }
 
 .services-status--error {
@@ -130,8 +132,9 @@
 }
 
 .service-desc {
-  color: var(--color-deep);
-  opacity: 0.85;
+  font-size: var(--text-body-sm);
+  line-height: var(--text-body-line);
+  color: var(--text-muted);
   margin: 0;
 }
 

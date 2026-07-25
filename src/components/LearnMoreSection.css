@@ -51,7 +51,17 @@
 .why-choose-lead {
   max-width: 34rem;
   margin: 0;
-  color: #475569;
+  color: var(--text-muted);
+}
+
+.why-choose-stat__detail {
+  margin: 0;
+  color: var(--text-muted);
+}
+
+.why-choose-card__desc {
+  margin: 0;
+  color: var(--text-muted);
 }
 
 .why-choose-visual {
@@ -148,11 +158,6 @@
   color: var(--color-deep);
 }
 
-.why-choose-stat__detail {
-  margin: 0;
-  color: #64748b;
-}
-
 .why-choose-cards {
   display: grid;
   gap: 1rem;
@@ -210,11 +215,6 @@
 .why-choose-card__title {
   margin: 0 0 0.55rem;
   color: var(--color-deep);
-}
-
-.why-choose-card__desc {
-  margin: 0;
-  color: #64748b;
 }
 
 @media (max-width: 767px) {

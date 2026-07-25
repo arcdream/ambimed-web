@@ -14,7 +14,7 @@
   --home-heading-track: -0.02em;
   --home-section-title: clamp(1.75rem, 3.5vw, 2.5rem);
   --home-card-title: 1.125rem;
-  --home-meta: 0.875rem;
+  --home-meta: 0.9375rem;
 
   font-family: var(--home-font);
   -webkit-font-smoothing: antialiased;

@@ -206,7 +206,6 @@
   font-size: var(--text-body-sm);
   line-height: var(--text-body-line);
   color: var(--text-body);
-  opacity: 0.92;
 }
 
 .contact-ref-heading {
@@ -218,8 +217,9 @@
 
 .contact-ref-line {
   margin: 0 0 0.5rem;
-  font-size: 0.95rem;
-  color: var(--color-deep);
+  font-size: var(--text-body-sm);
+  line-height: var(--text-body-sm-line);
+  color: var(--text-body);
   display: flex;
   flex-direction: column;
   gap: 0.15rem;

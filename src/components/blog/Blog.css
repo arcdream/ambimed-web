@@ -107,7 +107,7 @@
 .blog-card-desc {
   margin: 0 0 0.85rem;
   font-size: var(--text-body-sm);
-  line-height: var(--text-body-sm-line);
+  line-height: var(--text-body-line);
   color: var(--text-muted);
   flex: 1;
 }
@@ -380,6 +380,7 @@
   }
 
   .blog-article-body {
-    font-size: 1rem;
+    font-size: var(--text-body-sm);
+    line-height: var(--text-body-line);
   }
 }

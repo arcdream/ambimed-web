@@ -1,0 +1,219 @@
+/**
+ * Site-wide body text readability — headings and content unchanged.
+ */
+
+/* —— Service landing pages —— */
+.svc-hero-desc,
+.svc-help-card p,
+.svc-steps p,
+.svc-why-item,
+.svc-faq-answer,
+.svc-breadcrumbs {
+  opacity: 1;
+}
+
+.svc-hero-desc {
+  font-size: var(--text-body-size);
+  line-height: var(--text-body-line);
+  color: var(--text-body);
+}
+
+.svc-help-card p,
+.svc-steps p {
+  font-size: var(--text-body-sm);
+  line-height: var(--text-body-line);
+  color: var(--text-muted);
+}
+
+.svc-faq-answer {
+  font-size: var(--text-body-sm);
+  line-height: var(--text-body-line);
+  color: var(--text-body);
+}
+
+.svc-breadcrumbs {
+  font-size: var(--text-caption);
+  line-height: var(--text-caption-line);
+  color: var(--text-muted);
+}
+
+.svc-trust-row,
+.svc-hero-call-hint {
+  font-size: var(--text-body-sm);
+  line-height: var(--text-body-sm-line);
+  color: var(--text-muted);
+}
+
+/* —— FAQ accordion (homepage / shared) —— */
+.faq-answer {
+  font-size: var(--text-body-sm);
+  line-height: var(--text-body-line);
+  color: var(--text-body);
+}
+
+.faq-question {
+  font-size: var(--text-body-sm);
+  line-height: 1.45;
+}
+
+/* —— Why choose / cards —— */
+.why-choose-lead,
+.why-choose-card__desc,
+.why-choose-stat__detail {
+  font-size: var(--text-body-sm);
+  line-height: var(--text-body-line);
+  color: var(--text-muted);
+}
+
+/* —— Services grid —— */
+.services-status,
+.service-desc {
+  font-size: var(--text-body-sm);
+  line-height: var(--text-body-line);
+  color: var(--text-muted);
+}
+
+/* —— Pricing section body text —— */
+.services-pricing-lead,
+.services-pricing-status,
+.services-pricing-custom-quote__text,
+.services-pricing-footnote,
+.services-pricing-caregiver-note {
+  font-size: var(--text-body-sm);
+  line-height: var(--text-body-line);
+  color: var(--text-muted);
+}
+
+.services-pricing-card__desc {
+  font-size: var(--text-caption);
+  line-height: var(--text-caption-line);
+  color: var(--text-muted);
+}
+
+.services-pricing-line__name {
+  font-size: var(--text-caption);
+  line-height: 1.4;
+}
+
+.services-pricing-line__detail {
+  font-size: var(--text-caption);
+  color: var(--text-muted);
+}
+
+.services-pricing-savings {
+  font-size: var(--text-caption);
+  line-height: var(--text-caption-line);
+}
+
+.services-pricing-card__monthly-label,
+.services-pricing-card__monthly-daily {
+  font-size: var(--text-caption);
+}
+
+/* —— About & contact pages —— */
+.about-page-text,
+.why-ambimed-intro p,
+.why-ambimed-card__desc,
+.our-story-text,
+.contact-form-lead,
+.contact-form-highlights li,
+.contact-ref-intro,
+.contact-ref-line,
+.contact-ref-list,
+.achievements-lead {
+  font-size: var(--text-body-sm);
+  line-height: var(--text-body-line);
+  color: var(--text-muted);
+}
+
+.about-page-list,
+.contact-ref-intro {
+  color: var(--text-body);
+}
+
+.legal-lead,
+.legal-section p,
+.legal-section li,
+.terms-lead {
+  font-size: var(--text-body-sm);
+  line-height: var(--text-body-line);
+  color: var(--text-body);
+}
+
+.legal-meta {
+  font-size: var(--text-caption);
+  color: var(--text-muted);
+}
+
+/* —— Blog —— */
+.blog-page-lead,
+.blog-card-desc,
+.blog-article-body {
+  font-size: var(--text-body-sm);
+  line-height: var(--text-body-line);
+  color: var(--text-body);
+}
+
+.blog-page-lead,
+.blog-card-desc {
+  color: var(--text-muted);
+}
+
+.blog-article-meta,
+.blog-breadcrumbs {
+  font-size: var(--text-caption);
+  line-height: var(--text-caption-line);
+  color: var(--text-muted);
+  opacity: 1;
+}
+
+/* —— Testimonials —— */
+.testimonial-text {
+  font-size: var(--text-body-sm);
+  line-height: var(--text-body-line);
+  color: var(--text-body);
+}
+
+.testimonial-role {
+  font-size: var(--text-caption);
+  color: var(--text-muted);
+}
+
+/* —— SEO / guide sections —— */
+.seo-guide-paragraph,
+.seo-article-p,
+.recognition-panel__lead,
+.recognition-panel__list li,
+.apps-card__lead,
+.apps-card__features li,
+.app-strip__sub,
+.home-book-lead,
+.home-book-highlights li {
+  font-size: var(--text-body-sm);
+  line-height: var(--text-body-line);
+}
+
+.hero-simple__lead {
+  font-size: var(--text-body-size);
+  line-height: var(--text-body-line);
+  color: var(--text-muted);
+}
+
+.page-hero__desc {
+  font-size: var(--text-body-size);
+  line-height: var(--text-body-line);
+  color: var(--text-muted);
+}
+
+/* —— Footer (dark bg — keep light text, improve size) —— */
+.footer-tagline,
+.footer-link,
+.footer-contact p {
+  font-size: var(--text-caption);
+  line-height: var(--text-caption-line);
+}
+
+.footer-bottom p,
+.footer-legal-link {
+  font-size: var(--text-caption);
+}
