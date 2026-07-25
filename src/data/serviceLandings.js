@@ -28,10 +28,10 @@ export const serviceLandings = [
       items: [
         { icon: '🛁', title: 'Personal Care', description: 'Assistance with bathing, grooming, dressing, and hygiene with dignity and respect.' },
         { icon: '🚶', title: 'Mobility Assistance', description: 'Help with walking, transferring, and safe movement around the home.' },
-        { icon: '🍽️', title: 'Meal Preparation', description: 'Nutritious meal preparation tailored to dietary needs and preferences.' },
+        { icon: '🥄', title: 'Feeding Assistance', description: 'Hands-on help with meals and feeding for patients who need support eating safely and comfortably.' },
         { icon: '💬', title: 'Companionship', description: 'Meaningful conversation, emotional support, and engagement in daily activities.' },
         { icon: '💊', title: 'Medication Reminders', description: 'Timely reminders to ensure medications are taken as prescribed.' },
-        { icon: '🏠', title: 'Light Housekeeping', description: 'Keeping the living space clean, organized, and comfortable.' },
+        { icon: '🛡️', title: 'Patient Safety & Supervision', description: 'Attentive supervision to reduce fall risks and ensure patient safety and comfort.' },
       ],
     },
     whyChoose: {

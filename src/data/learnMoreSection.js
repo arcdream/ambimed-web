@@ -5,8 +5,8 @@ export const learnMoreSection = {
   titleMain: 'Choose Ambimed',
   lead:
     'Dependable, affordable home healthcare — verified caregivers and nurses, transparent pricing, and support you can reach by phone or WhatsApp any time.',
-  image: '/assets/home-caregiver-ambimed.png',
-  imageAlt: 'Ambimed caregiver providing compassionate home care to a senior at home',
+  image: '/assets/why-choose-ambimed.png',
+  imageAlt: 'Ambimed home nurse checking blood pressure for an elderly patient at home',
   stats: [
     {
       value: '25,000+',
