@@ -4,7 +4,8 @@
 .marketing-home {
   --home-font: var(--font-inter), var(--font-dm-sans), system-ui, -apple-system, sans-serif;
   --home-text: #334155;
-  --home-text-muted: #64748b;
+  --home-text-muted: #475569;
+  --home-intro-text: #334155;
   --home-body: 1.125rem;
   --home-body-sm: 1rem;
   --home-body-line: 1.7;
@@ -67,12 +68,15 @@
   line-height: var(--home-body-line);
 }
 
-.marketing-home .services-intro,
 .marketing-home .why-choose-lead,
 .marketing-home .home-book-lead,
 .marketing-home .apps-card__lead,
 .marketing-home .recognition-panel__dept {
   color: var(--home-text-muted);
+}
+
+.marketing-home .services-intro {
+  color: var(--home-intro-text);
 }
 
 .marketing-home .seo-guide-paragraph,
