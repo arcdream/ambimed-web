@@ -28,38 +28,40 @@ export function LearnMoreSection() {
           </Reveal>
         </div>
 
-        <div className="why-choose-stats">
-          {stats.map((stat, i) => (
-            <Reveal
-              key={stat.label}
-              className="why-choose-stat"
-              delay={0.1 + i * 0.06}
-              y={14}
-              whileHover={{ y: -3 }}
-            >
-              <p className="why-choose-stat__value">{stat.value}</p>
-              <p className="why-choose-stat__label">{stat.label}</p>
-              <p className="why-choose-stat__detail">{stat.detail}</p>
-            </Reveal>
-          ))}
-        </div>
+        <div className="why-choose-points">
+          <div className="why-choose-stats">
+            {stats.map((stat, i) => (
+              <Reveal
+                key={stat.label}
+                className="why-choose-stat"
+                delay={0.1 + i * 0.06}
+                y={14}
+                whileHover={{ y: -3 }}
+              >
+                <p className="why-choose-stat__value">{stat.value}</p>
+                <p className="why-choose-stat__label">{stat.label}</p>
+                <p className="why-choose-stat__detail">{stat.detail}</p>
+              </Reveal>
+            ))}
+          </div>
 
-        <div className="why-choose-cards">
-          {cards.map((card, i) => (
-            <Reveal
-              key={card.title}
-              className="why-choose-card"
-              delay={0.14 + i * 0.06}
-              y={18}
-              whileHover={{ y: -5 }}
-            >
-              <span className="why-choose-card__icon" aria-hidden>
-                <Check strokeWidth={2.5} />
-              </span>
-              <h3 className="why-choose-card__title">{card.title}</h3>
-              <p className="why-choose-card__desc">{card.description}</p>
-            </Reveal>
-          ))}
+          <div className="why-choose-cards">
+            {cards.map((card, i) => (
+              <Reveal
+                key={card.title}
+                className="why-choose-card"
+                delay={0.14 + i * 0.06}
+                y={18}
+                whileHover={{ y: -5 }}
+              >
+                <span className="why-choose-card__icon" aria-hidden>
+                  <Check strokeWidth={2.5} />
+                </span>
+                <h3 className="why-choose-card__title">{card.title}</h3>
+                <p className="why-choose-card__desc">{card.description}</p>
+              </Reveal>
+            ))}
+          </div>
         </div>
       </div>
     </section>

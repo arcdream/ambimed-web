@@ -97,11 +97,15 @@
   }
 }
 
+.why-choose-points {
+  display: block;
+}
+
 .why-choose-stats {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1rem;
-  margin-bottom: 2rem;
+  grid-template-columns: 1fr;
+  gap: 0.85rem;
+  margin-bottom: 1.75rem;
 }
 
 @media (min-width: 768px) {
@@ -121,6 +125,7 @@
     0 10px 32px rgba(29, 61, 114, 0.08),
     0 2px 8px rgba(29, 61, 114, 0.04);
   transition: box-shadow 0.3s ease, transform 0.3s ease;
+  min-height: 100%;
 }
 
 .why-choose-stat:hover {
@@ -210,6 +215,53 @@
 .why-choose-card__desc {
   margin: 0;
   color: #64748b;
+}
+
+@media (max-width: 767px) {
+  .section-why-choose {
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+    padding-left: max(1rem, env(safe-area-inset-left, 0px));
+    padding-right: max(1rem, env(safe-area-inset-right, 0px));
+  }
+
+  .section-why-choose .container {
+    padding-right: 4.25rem;
+  }
+
+  .why-choose-intro {
+    gap: 1.35rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .why-choose-title {
+    margin-bottom: 0.85rem;
+  }
+
+  .why-choose-visual__frame {
+    width: 100%;
+    max-width: none;
+    animation: none;
+  }
+
+  .why-choose-stats {
+    grid-template-columns: 1fr;
+    gap: 0.85rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .why-choose-cards {
+    grid-template-columns: 1fr;
+    gap: 0.85rem;
+  }
+
+  .why-choose-stat {
+    padding: 1.2rem 1.15rem;
+  }
+
+  .why-choose-card {
+    padding: 1.25rem 1.15rem 1.3rem;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
