@@ -28,7 +28,7 @@ export const learnMoreSection = {
     {
       title: 'Verified caregivers',
       description:
-        'Every professional passes background checks, ID verification, and skills assessment before entering your home.',
+        'Every professional passes police verification, background checks, ID verification, and skills assessment before entering your home.',
     },
     {
       title: 'Transparent pricing',

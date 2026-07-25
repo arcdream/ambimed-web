@@ -26,7 +26,7 @@ export const homeSeoArticle = {
       heading: 'Services designed for real life',
       layout: 'text-right',
       image: '/assets/service-elder-care.png',
-      imageAlt: 'Elder care and daily living support at home',
+      imageAlt: 'Ambimed caregiver monitoring blood pressure for an elderly patient at home',
       paragraphs: [
         'Our service lines reflect how families actually live. **Elder care** focuses on dignity, mobility, medication reminders, and companionship. **Physiotherapy at home** supports post-operative rehab, chronic pain, and stiffness — planned around your space and schedule.',
         '**Home nurses** bring wound care, injections, vitals monitoring, and discharge recovery support. **Mother and baby care** offers gentle assistance during postpartum — newborn handling, feeding support, and recovery for the mother.',
@@ -38,7 +38,7 @@ export const homeSeoArticle = {
       heading: 'Quality people and transparent expectations',
       layout: 'text-left',
       image: '/assets/service-home-nurses.png',
-      imageAlt: 'Skilled home nurse providing professional care',
+      imageAlt: 'Ambimed caregiver assisting an elderly patient with medication at home',
       paragraphs: [
         'Trust is earned at the front door. We invest in **training, grooming, and background checks** because families deserve professionals who are respectful, punctual, and consistent.',
         'We also believe pricing should be easy to understand. Ambimed is committed to **fair, transparent billing** — scope and frequency explained in plain language before you commit to longer or specialised plans.',
@@ -49,7 +49,7 @@ export const homeSeoArticle = {
       heading: 'How to get started',
       layout: 'text-right',
       image: '/assets/service-physiotherapy.png',
-      imageAlt: 'Physiotherapy session at home',
+      imageAlt: 'Elderly woman booking home healthcare services on her phone at home',
       paragraphs: [
         'We serve multiple cities; availability can vary by locality and visit type. Use phone, WhatsApp, or email in our contact section for **practical guidance on lead times** and service coverage at your address.',
         'Getting started is straightforward: **choose a service**, pick a time window, and confirm your booking. For complex needs — multiple weekly visits, combined nursing and physio, or ongoing elder support — a short conversation helps us align skills and billing with your goals.',
