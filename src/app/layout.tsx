@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from 'next'
 import { DM_Sans, Inter, Source_Serif_4 } from 'next/font/google'
 import '@/index.css'
 import '@/mobile.css'
+import '@/components/marketing/MarketingHome.css'
 import { getSupabaseEnv } from '@/lib/supabase-env'
 import { Providers } from '@/providers/Providers'
 

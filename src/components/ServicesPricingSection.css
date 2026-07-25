@@ -61,19 +61,19 @@
 
 .services-pricing-title {
   margin: 0 0 0.65rem;
-  font-family: var(--font-dm-sans, var(--font-serif)), system-ui, sans-serif;
+  font-family: var(--font-sans);
   font-size: clamp(1.9rem, 4.5vw, 2.55rem);
   font-weight: 700;
   line-height: 1.15;
   letter-spacing: -0.02em;
-  color: #0b3b8c;
+  color: var(--color-deep);
 }
 
 .services-pricing-lead {
   margin: 0;
-  font-size: 1rem;
-  line-height: 1.65;
-  color: #475569;
+  font-size: var(--text-body-size);
+  line-height: var(--text-body-line);
+  color: var(--text-muted);
 }
 
 .services-pricing-divider {
@@ -191,7 +191,7 @@
   max-width: 16rem;
   font-size: 0.8125rem;
   line-height: 1.55;
-  color: #64748b;
+  color: var(--text-muted);
   display: -webkit-box;
   -webkit-line-clamp: 3;
   -webkit-box-orient: vertical;

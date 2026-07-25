@@ -18,10 +18,9 @@
 .achievements-lead {
   margin: 0 0 2rem;
   max-width: 42rem;
-  font-size: 1.02rem;
-  line-height: 1.65;
-  color: var(--color-deep);
-  opacity: 0.88;
+  font-size: var(--text-body-size);
+  line-height: var(--text-body-line);
+  color: var(--text-muted);
 }
 
 .achievements-grid {

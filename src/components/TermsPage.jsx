@@ -13,6 +13,7 @@ export function TermsPage() {
   return (
     <>
       <Header />
+      <main className="marketing-home">
       <article className="terms-page container">
         <p className="terms-back">
           <Link href={loginBookingDisabled ? '/' : '/app/login'}>
@@ -38,6 +39,7 @@ export function TermsPage() {
           <Link href="/">Website home</Link>
         </p>
       </article>
+      </main>
       <Footer />
     </>
   )

@@ -6,8 +6,14 @@
   --color-deep-90: rgba(29, 61, 114, 0.9);
   --color-bright-15: rgba(0, 120, 212, 0.15);
   --color-deep-08: rgba(29, 61, 114, 0.08);
-  --font-sans: var(--font-dm-sans), 'DM Sans', system-ui, -apple-system, sans-serif;
+  --font-sans: var(--font-inter), var(--font-dm-sans), system-ui, -apple-system, sans-serif;
   --font-serif: var(--font-source-serif), 'Source Serif 4', Georgia, serif;
+  --text-body: #334155;
+  --text-muted: #475569;
+  --text-body-size: 1.125rem;
+  --text-body-line: 1.7;
+  --text-body-sm: 1rem;
+  --text-body-sm-line: 1.6;
   --container: min(1200px, 100% - 2rem);
   --radius: 12px;
   --shadow: 0 4px 24px rgba(29, 61, 114, 0.12);
@@ -32,15 +38,16 @@ html {
 body {
   margin: 0;
   font-family: var(--font-sans);
-  color: var(--color-deep);
+  color: var(--text-body);
   background: var(--color-white);
-  line-height: 1.6;
+  line-height: var(--text-body-sm-line);
   -webkit-font-smoothing: antialiased;
 }
 
 h1, h2, h3, h4 {
   font-weight: 700;
   line-height: 1.2;
+  color: var(--color-deep);
 }
 
 a {
