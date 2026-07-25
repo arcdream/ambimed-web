@@ -2,18 +2,19 @@
  * Shared typography for the marketing homepage — Inter scale aligned with Hero.
  */
 .marketing-home {
-  --home-font: var(--font-inter), var(--font-dm-sans), system-ui, -apple-system, sans-serif;
-  --home-text: #334155;
-  --home-text-muted: #64748b;
-  --home-body: 1.125rem;
-  --home-body-sm: 1rem;
-  --home-body-line: 1.7;
-  --home-body-sm-line: 1.6;
+  --home-font: var(--font-sans);
+  --home-text: var(--text-body);
+  --home-text-muted: var(--text-muted);
+  --home-intro-text: var(--text-body);
+  --home-body: var(--text-body-size);
+  --home-body-sm: var(--text-body-sm);
+  --home-body-line: var(--text-body-line);
+  --home-body-sm-line: var(--text-body-sm-line);
   --home-heading-line: 1.15;
   --home-heading-track: -0.02em;
   --home-section-title: clamp(1.75rem, 3.5vw, 2.5rem);
   --home-card-title: 1.125rem;
-  --home-meta: 0.875rem;
+  --home-meta: 0.9375rem;
 
   font-family: var(--home-font);
   -webkit-font-smoothing: antialiased;
@@ -67,12 +68,15 @@
   line-height: var(--home-body-line);
 }
 
-.marketing-home .services-intro,
 .marketing-home .why-choose-lead,
 .marketing-home .home-book-lead,
 .marketing-home .apps-card__lead,
 .marketing-home .recognition-panel__dept {
   color: var(--home-text-muted);
+}
+
+.marketing-home .services-intro {
+  color: var(--home-intro-text);
 }
 
 .marketing-home .seo-guide-paragraph,
@@ -242,5 +246,140 @@
   font-family: var(--home-font);
   font-size: var(--home-card-title);
   font-weight: 700;
+}
+
+/* —— Shared emphasis (matches SEO guide paragraphs) —— */
+.marketing-home strong {
+  font-weight: 600;
+  color: var(--color-deep);
+}
+
+/* —— Inner pages: hero, about, contact, pricing, legal, blog —— */
+.marketing-home .page-hero__title,
+.marketing-home .page-hero__desc,
+.marketing-home .page-hero__eyebrow {
+  font-family: var(--home-font);
+}
+
+.marketing-home .why-ambimed-intro p,
+.marketing-home .about-page-text,
+.marketing-home .about-page-list,
+.marketing-home .achievements-lead,
+.marketing-home .contact-form-lead,
+.marketing-home .contact-ref-intro,
+.marketing-home .services-pricing-lead,
+.marketing-home .legal-lead,
+.marketing-home .legal-section p,
+.marketing-home .legal-section li,
+.marketing-home .blog-page-lead,
+.marketing-home .blog-article-body,
+.marketing-home .blog-card-desc {
+  font-family: var(--home-font);
+  font-size: var(--home-body);
+  line-height: var(--home-body-line);
+  color: var(--home-text);
+}
+
+.marketing-home .why-ambimed-card__desc,
+.marketing-home .contact-ref-list,
+.marketing-home .contact-ref-line,
+.marketing-home .blog-card-desc,
+.marketing-home .blog-article-meta,
+.marketing-home .blog-breadcrumbs {
+  font-family: var(--home-font);
+  font-size: var(--home-body-sm);
+  line-height: var(--home-body-sm-line);
+}
+
+.marketing-home .why-ambimed-intro p,
+.marketing-home .about-page-text,
+.marketing-home .achievements-lead,
+.marketing-home .contact-form-lead,
+.marketing-home .services-pricing-lead,
+.marketing-home .blog-page-lead {
+  color: var(--home-text-muted);
+}
+
+.marketing-home .about-page-list,
+.marketing-home .contact-ref-intro,
+.marketing-home .legal-section p,
+.marketing-home .legal-section li,
+.marketing-home .blog-article-body {
+  color: var(--home-text);
+}
+
+.marketing-home .why-ambimed-card__title,
+.marketing-home .about-page-heading,
+.marketing-home .about-page-subheading,
+.marketing-home .contact-form-title,
+.marketing-home .contact-ref-heading,
+.marketing-home .services-pricing-title,
+.marketing-home .blog-card-title,
+.marketing-home .blog-article-title,
+.marketing-home .blog-related-title,
+.marketing-home .legal-page h1,
+.marketing-home .legal-section h2,
+.marketing-home .terms-page h1 {
+  font-family: var(--home-font);
+  font-weight: 700;
+  color: var(--color-deep);
+}
+
+.marketing-home .why-ambimed-card__desc,
+.marketing-home .contact-ref-list,
+.marketing-home .contact-ref-line,
+.marketing-home .services-pricing-card__desc {
+  color: var(--home-text-muted);
+}
+
+.marketing-home .legal-meta {
+  font-family: var(--home-font);
+  font-size: var(--home-meta);
+  color: var(--home-text-muted);
+}
+
+.marketing-home .services-pricing-title {
+  font-family: var(--home-font);
+  font-size: var(--home-section-title);
+  line-height: var(--home-heading-line);
+  letter-spacing: var(--home-heading-track);
+}
+
+.marketing-home .about-page-text,
+.marketing-home .about-page-list {
+  font-size: var(--home-body-sm);
+  line-height: var(--home-body-sm-line);
+}
+
+.marketing-home .why-ambimed-card__title {
+  font-size: var(--home-card-title);
+}
+
+.marketing-home .why-ambimed-card__desc {
+  color: var(--home-text-muted);
+}
+
+.marketing-home .blog-article-body h2,
+.marketing-home .blog-article-body h3 {
+  font-family: var(--home-font);
+  color: var(--color-deep);
+}
+
+.marketing-home .blog-article-body strong {
+  font-weight: 600;
+  color: var(--color-deep);
+}
+
+.marketing-home .btn,
+.marketing-home .contact-form-quick-btn,
+.marketing-home .terms-pdf-btn {
+  font-family: var(--home-font);
+}
+
+.marketing-home .terms-lead {
+  font-family: var(--home-font);
+  font-size: var(--home-body);
+  line-height: var(--home-body-line);
+  color: var(--home-text);
 }
 

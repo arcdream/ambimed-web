@@ -12,7 +12,7 @@ export function BlogShell({ children }: BlogShellProps) {
   return (
     <>
       <Header />
-      <main className="blog-main">{children}</main>
+      <main className="blog-main marketing-home">{children}</main>
       <Footer />
     </>
   )

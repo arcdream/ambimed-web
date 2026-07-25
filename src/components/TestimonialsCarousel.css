@@ -52,7 +52,9 @@
 }
 
 .testimonial-text {
-  color: var(--color-deep);
+  font-size: var(--text-body-sm);
+  line-height: var(--text-body-line);
+  color: var(--text-body);
   margin: 0 0 1rem;
   font-style: italic;
 }
@@ -65,13 +67,16 @@
 
 .testimonial-name {
   margin: 0;
+  font-size: var(--text-body-sm);
+  font-weight: 700;
   color: var(--color-deep);
 }
 
 .testimonial-role {
   margin: 0;
-  color: var(--color-deep);
-  opacity: 0.8;
+  font-size: var(--text-caption);
+  line-height: var(--text-caption-line);
+  color: var(--text-muted);
 }
 
 .testimonials-carousel__dots {

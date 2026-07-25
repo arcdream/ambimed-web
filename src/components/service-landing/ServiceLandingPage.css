@@ -55,8 +55,9 @@
   align-items: center;
   gap: 0.35rem;
   margin-bottom: 1.25rem;
-  color: var(--color-deep);
-  opacity: 0.75;
+  font-size: var(--text-caption);
+  line-height: var(--text-caption-line);
+  color: var(--text-muted);
 }
 
 .svc-breadcrumbs a {
@@ -85,8 +86,9 @@
 }
 
 .svc-hero-desc {
-  color: var(--color-deep);
-  opacity: 0.9;
+  font-size: var(--text-body-size);
+  line-height: var(--text-body-line);
+  color: var(--text-body);
   margin: 0 0 1.5rem;
   max-width: 540px;
 }
@@ -182,8 +184,9 @@
 
 .svc-help-card p {
   margin: 0;
-  color: var(--color-deep);
-  opacity: 0.88;
+  font-size: var(--text-body-sm);
+  line-height: var(--text-body-line);
+  color: var(--text-muted);
 }
 
 .svc-section-cta {
@@ -267,8 +270,9 @@
 
 .svc-steps p {
   margin: 0;
-  color: var(--color-deep);
-  opacity: 0.85;
+  font-size: var(--text-body-sm);
+  line-height: var(--text-body-line);
+  color: var(--text-muted);
 }
 
 .svc-faq-form-grid {
@@ -317,8 +321,9 @@
 
 .svc-faq-answer {
   padding: 0 1.15rem 1rem;
-  color: var(--color-deep);
-  opacity: 0.9;
+  font-size: var(--text-body-sm);
+  line-height: var(--text-body-line);
+  color: var(--text-body);
 }
 
 .svc-lead-form-wrap {

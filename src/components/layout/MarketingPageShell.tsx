@@ -14,7 +14,7 @@ export function MarketingPageShell({ children, mainClassName = '' }: MarketingPa
   return (
     <>
       <Header />
-      <main className={`marketing-page-main${mainClassName ? ` ${mainClassName}` : ''}`}>{children}</main>
+      <main className={`marketing-page-main marketing-home${mainClassName ? ` ${mainClassName}` : ''}`}>{children}</main>
       <Footer />
     </>
   )

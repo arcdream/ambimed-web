@@ -1,9 +1,12 @@
 'use client'
 
+import { Check, MessageCircle, Phone } from 'lucide-react'
 import { Reveal } from '@/components/motion/Reveal'
 import Link from 'next/link'
 import { config } from '../data/config'
+import { homeLeadForm } from '@/data/homeLeadForm'
 import { isLoginAndBookingDisabled } from '@/lib/featureFlags'
+import { ServiceLeadForm } from '@/components/service-landing/ServiceLeadForm'
 import './Contact.css'
 
 const LOGO_IMG = '/assets/ambimed-logo.png'
@@ -11,6 +14,19 @@ const LOGO_IMG = '/assets/ambimed-logo.png'
 const CONTACT = config.contact
 const SOCIAL = config.social
 const CITIES = config.citiesOperating ?? []
+
+const CONTACT_FORM = {
+  eyebrow: 'Request a callback',
+  title: 'Tell us how we can help',
+  lead:
+    'Share a few details and our care team will call you within 30 minutes — for quotes, service questions, or booking support.',
+  highlights: [
+    'Response within 30 minutes on business days',
+    'Transparent pricing before you commit',
+    'Support across 12+ cities in India',
+  ],
+  formTitle: 'Send your request',
+}
 
 export function Contact({ embedded = false }) {
   const loginBookingDisabled = isLoginAndBookingDisabled()
@@ -29,6 +45,52 @@ export function Contact({ embedded = false }) {
               Contact us
             </Reveal>
           </>
+        ) : null}
+
+        {embedded ? (
+          <Reveal className="contact-form-block" y={20}>
+            <div className="contact-form-grid">
+              <div className="contact-form-copy">
+                <p className="contact-form-eyebrow">{CONTACT_FORM.eyebrow}</p>
+                <h2 className="contact-form-title">{CONTACT_FORM.title}</h2>
+                <p className="contact-form-lead">{CONTACT_FORM.lead}</p>
+                <ul className="contact-form-highlights">
+                  {CONTACT_FORM.highlights.map((item) => (
+                    <li key={item}>
+                      <Check className="contact-form-highlights__icon" strokeWidth={2.5} aria-hidden />
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
+                <div className="contact-form-quick">
+                  <a href={telHref} className="contact-form-quick-btn contact-form-quick-btn--call">
+                    <Phone aria-hidden />
+                    Call {CONTACT.phone}
+                  </a>
+                  {waHref ? (
+                    <a
+                      href={waHref}
+                      className="contact-form-quick-btn contact-form-quick-btn--whatsapp"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <MessageCircle aria-hidden />
+                      WhatsApp
+                    </a>
+                  ) : null}
+                </div>
+              </div>
+
+              <div className="contact-form-wrap">
+                <ServiceLeadForm
+                  formTitle={CONTACT_FORM.formTitle}
+                  serviceTitle={homeLeadForm.defaultService}
+                  defaultService={homeLeadForm.defaultService}
+                  serviceOptions={homeLeadForm.serviceOptions}
+                />
+              </div>
+            </div>
+          </Reveal>
         ) : null}
 
         <Reveal className="contact-ref" y={20}>

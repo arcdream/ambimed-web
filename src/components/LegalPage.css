@@ -32,15 +32,14 @@
 .legal-meta {
   margin: 0 0 1.25rem;
   font-size: 0.875rem;
-  color: var(--color-deep);
-  opacity: 0.65;
+  color: var(--text-muted);
 }
 
 .legal-lead {
   margin: 0 0 2rem;
-  font-size: 1.0625rem;
-  line-height: 1.7;
-  color: var(--color-deep);
+  font-size: var(--text-body-size);
+  line-height: var(--text-body-line);
+  color: var(--text-body);
 }
 
 .legal-section {
@@ -56,10 +55,9 @@
 
 .legal-section p,
 .legal-section li {
-  font-size: 0.9875rem;
-  line-height: 1.7;
-  color: var(--color-deep);
-  opacity: 0.92;
+  font-size: var(--text-body-sm);
+  line-height: var(--text-body-line);
+  color: var(--text-body);
 }
 
 .legal-section p {

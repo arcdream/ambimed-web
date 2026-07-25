@@ -26,8 +26,9 @@
 
 .footer-tagline {
   margin: 0.5rem 0 0;
-  opacity: 0.9;
-  font-size: 0.95rem;
+  font-size: var(--text-caption);
+  line-height: var(--text-caption-line);
+  color: rgba(255, 255, 255, 0.92);
 }
 
 .footer-section-heading {
@@ -47,11 +48,12 @@
 .footer-link {
   background: none;
   border: none;
-  color: rgba(255,255,255,0.9);
+  color: rgba(255, 255, 255, 0.92);
   font: inherit;
   cursor: pointer;
   padding: 0.25rem 0;
-  font-size: 0.9rem;
+  font-size: var(--text-caption);
+  line-height: var(--text-caption-line);
 }
 
 .footer-link:hover {
@@ -67,8 +69,9 @@
 
 .footer-contact p {
   margin: 0;
-  font-size: 0.9rem;
-  opacity: 0.9;
+  font-size: var(--text-caption);
+  line-height: var(--text-caption-line);
+  color: rgba(255, 255, 255, 0.92);
 }
 
 .footer-bottom {
@@ -87,8 +90,9 @@
 
 .footer-bottom p {
   margin: 0;
-  font-size: 0.85rem;
-  opacity: 0.85;
+  font-size: var(--text-caption);
+  line-height: var(--text-caption-line);
+  color: rgba(255, 255, 255, 0.88);
 }
 
 .footer-legal {
@@ -99,8 +103,9 @@
 }
 
 .footer-legal-link {
-  font-size: 0.8125rem;
-  color: rgba(255, 255, 255, 0.88);
+  font-size: var(--text-caption);
+  line-height: var(--text-caption-line);
+  color: rgba(255, 255, 255, 0.9);
   text-decoration: none;
   font-weight: 500;
 }

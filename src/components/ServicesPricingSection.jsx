@@ -1,6 +1,5 @@
 'use client'
 
-import { useEffect, useMemo, useState } from 'react'
 import Link from 'next/link'
 import { ArrowRight, Heart, ShieldCheck, Tag } from 'lucide-react'
 import { Reveal } from '@/components/motion/Reveal'
@@ -8,7 +7,6 @@ import { CallCareButton } from '@/components/CallCareButton'
 import { ServiceIcon } from '@/components/ServiceIcon'
 import { config } from '@/data/config'
 import { PRICING_CAREGIVER_NOTE, PRICING_FOOTNOTE } from '@/data/pricingCopy'
-import { isLoginAndBookingDisabled } from '@/lib/featureFlags'
 import { getTelHref } from '@/lib/contactLinks'
 import { useServiceCatalog } from '@/hooks/useServiceCatalog'
 import './ServicesPricingSection.css'
@@ -24,7 +22,6 @@ function formatInr(n) {
 }
 
 export function ServicesPricingSection({ embedded = false }) {
-  const loginBookingDisabled = isLoginAndBookingDisabled()
   const { plans, discountPct, loading, error } = useServiceCatalog()
 
   const displayDiscount = discountPct
@@ -92,7 +89,10 @@ export function ServicesPricingSection({ embedded = false }) {
                 <ServiceIcon name={plan.icon} className="services-pricing-card__icon-wrap" />
                 <h3 className="services-pricing-card__title">{plan.title}</h3>
                 <p className="services-pricing-card__desc">{plan.description}</p>
-                <span className="services-pricing-card__live-badge">Live catalogue</span>
+                <span className="services-pricing-card__live-badge">
+                  Live catalogue
+                  <ArrowRight className="services-pricing-card__live-badge-icon" strokeWidth={2.25} aria-hidden />
+                </span>
               </div>
 
               <div className="services-pricing-card__monthly">
@@ -144,12 +144,6 @@ export function ServicesPricingSection({ embedded = false }) {
               ) : null}
 
               <div className="services-pricing-card__foot">
-                {!loginBookingDisabled ? (
-                  <Link href={plan.bookHref} className="services-pricing-book">
-                    Book {plan.shortTitle}
-                    <ArrowRight className="services-pricing-book__arrow" strokeWidth={2.5} aria-hidden />
-                  </Link>
-                ) : null}
                 <Link href={plan.serviceHref} className="services-pricing-details-link">
                   View service details
                   <ArrowRight className="services-pricing-details-link__arrow" strokeWidth={2.25} aria-hidden />

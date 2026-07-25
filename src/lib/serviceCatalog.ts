@@ -2,7 +2,23 @@ import type { Service, ServiceSubtype } from '@/client-app/types/models'
 import { serviceLandings } from '@/data/serviceLandings'
 
 /** Card accent classes — visual only, not business data */
-const PRICING_ACCENTS = ['teal', 'blue', 'rose', 'violet', 'teal', 'blue'] as const
+const PRICING_ACCENTS = ['teal', 'rose', 'violet', 'amber'] as const
+const PRICING_ALL_ACCENTS = [...PRICING_ACCENTS, 'blue'] as const
+
+const PRICING_ACCENT_BY_SERVICE_ID: Record<string, PricingAccent> = {
+  '1': 'blue',
+  '2': 'blue',
+  '3': 'rose',
+  '5': 'teal',
+  '6': 'amber',
+}
+
+function getPricingAccent(serviceId: string, index: number): PricingAccent {
+  if (PRICING_ACCENT_BY_SERVICE_ID[serviceId]) {
+    return PRICING_ACCENT_BY_SERVICE_ID[serviceId]
+  }
+  return PRICING_ACCENTS[index % PRICING_ACCENTS.length]
+}
 
 /** Stable URL slugs for existing service landing pages */
 const LEGACY_SLUG_BY_SERVICE_ID: Record<string, string> = {
@@ -17,7 +33,7 @@ const PREVIEW_IMAGE_BY_SERVICE_ID = Object.fromEntries(
   serviceLandings.map((landing) => [landing.bookingServiceTypeId, landing.image]),
 ) as Record<string, string>
 
-export type PricingAccent = (typeof PRICING_ACCENTS)[number]
+export type PricingAccent = (typeof PRICING_ALL_ACCENTS)[number]
 
 export type PricingTier = {
   id: string
@@ -132,7 +148,7 @@ export function buildPricingPlans(services: Service[], discountPct: number): Pri
         shortTitle: service.name,
         description: service.description,
         icon: mapDbIconToUi(service.icon),
-        accent: PRICING_ACCENTS[index % PRICING_ACCENTS.length],
+        accent: getPricingAccent(service.id, index),
         tiers,
         daily: lowestList,
         discountedDaily: lowestDeal,

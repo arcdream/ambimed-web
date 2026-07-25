@@ -12,6 +12,7 @@ export function PrivacyPolicyPage() {
   return (
     <>
       <Header />
+      <main className="marketing-home">
       <article className="legal-page container">
         <p className="legal-back">
           <Link href="/">← Back to home</Link>
@@ -182,6 +183,7 @@ export function PrivacyPolicyPage() {
           <Link href="/">Home</Link>
         </p>
       </article>
+      </main>
       <Footer />
     </>
   )

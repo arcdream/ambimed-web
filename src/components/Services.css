@@ -10,13 +10,14 @@
   max-width: 36rem;
   margin: 0 auto 2rem;
   text-align: center;
-  color: #64748b;
 }
 
 .services-status {
   margin: 0 0 1.5rem;
   text-align: center;
-  color: #64748b;
+  font-size: var(--text-body-sm);
+  line-height: var(--text-body-line);
+  color: var(--text-muted);
 }
 
 .services-status--error {
@@ -68,13 +69,22 @@
   transform: scale(1.03);
 }
 
-.service-card-image-wrap + .service-title {
-  padding-top: 1rem;
-}
-
 .service-card .service-title,
 .service-card .service-desc {
-  padding: 0 1.25rem;
+  padding-inline: 1.25rem;
+}
+
+.service-card .service-title {
+  padding-inline: 1.25rem;
+  margin: 0 0 0.625rem;
+}
+
+.service-card-image-wrap + .service-title {
+  padding-top: 1.35rem;
+}
+
+.service-card .service-icon-wrap + .service-title {
+  padding-top: 0;
 }
 
 .service-card .service-desc {
@@ -119,12 +129,12 @@
 
 .service-title {
   color: var(--color-deep);
-  margin: 0 0 0.5rem;
 }
 
 .service-desc {
-  color: var(--color-deep);
-  opacity: 0.85;
+  font-size: var(--text-body-sm);
+  line-height: var(--text-body-line);
+  color: var(--text-muted);
   margin: 0;
 }
 

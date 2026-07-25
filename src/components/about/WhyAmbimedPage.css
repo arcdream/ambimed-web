@@ -10,9 +10,9 @@
 
 .why-ambimed-intro p {
   margin: 0;
-  font-size: 1.0625rem;
-  line-height: 1.7;
-  color: #475569;
+  font-size: var(--text-body-size);
+  line-height: var(--text-body-line);
+  color: var(--text-muted);
 }
 
 .why-ambimed-grid {
@@ -73,9 +73,9 @@
 
 .why-ambimed-card__desc {
   margin: 0;
-  font-size: 0.875rem;
-  line-height: 1.55;
-  color: #64748b;
+  font-size: var(--text-body-sm);
+  line-height: var(--text-body-sm-line);
+  color: var(--text-muted);
 }
 
 .why-ambimed-call-hint {

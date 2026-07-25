@@ -52,6 +52,7 @@ export function ServiceLeadForm({
   defaultCity = '',
   serviceOptions = null,
   defaultService = '',
+  formTitle = null,
 }) {
   const [submitted, setSubmitted] = useState(false)
   const [submitting, setSubmitting] = useState(false)
@@ -63,6 +64,7 @@ export function ServiceLeadForm({
   )
 
   const activeService = serviceOptions ? selectedService : serviceTitle
+  const resolvedFormTitle = formTitle ?? `Book ${activeService} Now`
 
   const descriptionWordCount = countWords(description)
 
@@ -137,7 +139,7 @@ export function ServiceLeadForm({
 
   return (
     <form className="svc-lead-form" onSubmit={handleSubmit} noValidate>
-      <h3 className="svc-lead-form-title">Book {activeService} Now</h3>
+      <h3 className="svc-lead-form-title">{resolvedFormTitle}</h3>
       <p className="svc-lead-form-hint">Fields marked with * are required.</p>
       <label className="svc-lead-form-label">
         Full Name <RequiredMark />
