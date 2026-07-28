@@ -50,6 +50,19 @@ export default function RootLayout({
 
   return (
     <html lang="en">
+      <head>
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-FJHBN0M07B" />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `
+              window.dataLayer = window.dataLayer || [];
+              function gtag(){dataLayer.push(arguments);}
+              gtag('js', new Date());
+              gtag('config', 'G-FJHBN0M07B');
+            `,
+          }}
+        />
+      </head>
       <body className={`${dmSans.variable} ${inter.variable} ${sourceSerif.variable}`}>
         <Providers supabaseConfig={supabaseConfig}>{children}</Providers>
       </body>
