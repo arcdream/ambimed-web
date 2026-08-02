@@ -11,7 +11,7 @@ export const serviceLandings = [
     seo: {
       title: 'Professional Caregiver Services for Home in Delhi NCR | Ambimed',
       description:
-        'Book verified caregiver assistants for elder care at home. Personal care, companionship, mobility help & medication reminders. Background-checked professionals across India.',
+        'Hire verified professional patient caregivers in Delhi NCR for elderly care, bedridden patients, recovery care and daily living assistance at home.',
       keywords:
         'caregiver services, elder care at home, home caregiver India, senior care assistant, Ambimed caregiver',
     },
@@ -143,7 +143,7 @@ export const serviceLandings = [
     seo: {
       title: 'Best Home Nursing Services in Delhi NCR |Hire Nurse for Home',
       description:
-        'Professional home nursing for post-surgery care, wound dressing, IV therapy & palliative support. Skilled, verified nurses across major Indian cities. Book online.',
+        'Book professional home nursing services in Delhi NCR. Certified nurses for post-surgery care, injections, wound dressing, elderly care & medical support at home.',
       keywords:
         'home nurse, nursing care at home, home nursing India, post surgery nurse, palliative care at home',
     },
@@ -210,7 +210,7 @@ export const serviceLandings = [
     seo: {
       title: 'Mother & Baby Care Service Home in Delhi NCR | Ambimed',
       description:
-        'Postnatal care, newborn support & mother wellness at home. Experienced caregivers for recovery, feeding support & baby care. Book trusted care across India.',
+        'Hire professional mother and newborn baby care services in Delhi NCR. Experienced caregivers for postnatal recovery and newborn assistance at home.',
       keywords:
         'mother baby care, postnatal care at home, newborn care India, japa nanny, maternity care at home',
     },
@@ -277,7 +277,7 @@ export const serviceLandings = [
     seo: {
       title: 'Professional care for geriatric patients at home Delhi NCR',
       description:
-        'Professional geriatric care at home — daily assistance, mobility support, medication reminders, and companionship for senior citizens.',
+        'Hire professional geriatric care services for elderly at home in Delhi NCR. We have trained caregivers for daily assistance, mobility support, and wellbeing monitoring with walking, oral feeding and medication. Companionship.',
       keywords: 'geriatric care, elderly care at home, senior care India, Ambimed geriatric',
     },
     hero: {
