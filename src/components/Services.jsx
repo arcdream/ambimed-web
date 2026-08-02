@@ -3,7 +3,7 @@
 import Link from 'next/link'
 import { Reveal } from '@/components/motion/Reveal'
 import { ServiceIcon } from '@/components/ServiceIcon'
-import { getServicePreviewImage, getServiceSlug, mapDbIconToUi } from '@/lib/serviceCatalog'
+import { getServicePath, getServicePreviewImage, mapDbIconToUi } from '@/lib/serviceCatalog'
 import { useServiceCatalog } from '@/hooks/useServiceCatalog'
 import './Services.css'
 
@@ -32,12 +32,12 @@ export function Services() {
 
         <div className="services-grid">
           {services.map((item, i) => {
-            const slug = getServiceSlug(item)
+            const path = getServicePath(item)
             const previewImage = getServicePreviewImage(item.id)
             return (
               <Link
                 key={item.id}
-                href={`/services/${slug}`}
+                href={`/services/${path}`}
                 className="service-card-link"
                 aria-label={`Learn about ${item.name}`}
               >

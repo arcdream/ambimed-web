@@ -20,13 +20,13 @@ function getPricingAccent(serviceId: string, index: number): PricingAccent {
   return PRICING_ACCENTS[index % PRICING_ACCENTS.length]
 }
 
-/** Stable URL slugs for existing service landing pages */
-const LEGACY_SLUG_BY_SERVICE_ID: Record<string, string> = {
-  '1': 'home-nurse',
+/** Stable URL paths for existing service landing pages */
+const LEGACY_PATH_BY_SERVICE_ID: Record<string, string> = {
+  '1': 'home-nurse/delhi-ncr',
   '2': 'physiotherapy',
-  '3': 'mother-baby',
-  '5': 'caregiver-assistant',
-  '6': 'geriatric-care',
+  '3': 'mother-baby-care/delhi-ncr',
+  '5': 'caregiver-assistant/delhi-ncr',
+  '6': 'geriatric-care/delhi-ncr',
 }
 
 const PREVIEW_IMAGE_BY_SERVICE_ID = Object.fromEntries(
@@ -77,7 +77,13 @@ function slugify(name: string): string {
 }
 
 export function getServiceSlug(service: Pick<Service, 'id' | 'name'>): string {
-  return LEGACY_SLUG_BY_SERVICE_ID[service.id] ?? slugify(service.name)
+  const path = LEGACY_PATH_BY_SERVICE_ID[service.id]
+  if (path) return path.split('/')[0]
+  return slugify(service.name)
+}
+
+export function getServicePath(service: Pick<Service, 'id' | 'name'>): string {
+  return LEGACY_PATH_BY_SERVICE_ID[service.id] ?? getServiceSlug(service)
 }
 
 export function getServicePreviewImage(serviceId: string): string | null {
@@ -139,10 +145,10 @@ export function buildPricingPlans(services: Service[], discountPct: number): Pri
       const lowestDeal = tiers.reduce((min, t) => (t.dealPrice < min ? t.dealPrice : min), tiers[0].dealPrice)
       const lowestList = tiers.reduce((min, t) => (t.listPrice < min ? t.listPrice : min), tiers[0].listPrice)
       const maxSavings = tiers.reduce((max, t) => (t.savings > max ? t.savings : max), 0)
-      const slug = getServiceSlug(service)
+      const path = getServicePath(service)
 
       return {
-        id: slug,
+        id: path.split('/')[0],
         bookingServiceTypeId: service.id,
         title: service.name,
         shortTitle: service.name,
@@ -156,19 +162,19 @@ export function buildPricingPlans(services: Service[], discountPct: number): Pri
         discountedMonthly: monthlyFromDaily(lowestDeal),
         maxSavings,
         bookHref: `/app/book/${service.id}`,
-        serviceHref: `/services/${slug}`,
+        serviceHref: `/services/${path}`,
       }
     })
 }
 
 export function buildServiceNavLinks(services: Service[]): ServiceNavLink[] {
   return services.map((service) => {
-    const slug = getServiceSlug(service)
+    const path = getServicePath(service)
     return {
       id: service.id,
       name: service.name,
-      slug,
-      href: `/services/${slug}`,
+      slug: path.split('/')[0],
+      href: `/services/${path}`,
     }
   })
 }

@@ -1,10 +1,11 @@
 /**
  * SEO service landing pages — one entry per service.
- * URL: /services/{slug}
+ * URL: /services/{slug} or /services/{slug}/{region}
  */
 export const serviceLandings = [
   {
     slug: 'caregiver-assistant',
+    region: 'delhi-ncr',
     bookingServiceTypeId: '5',
     image: '/assets/home-caregiver-ambimed.png',
     seo: {
@@ -136,6 +137,7 @@ export const serviceLandings = [
   },
   {
     slug: 'home-nurse',
+    region: 'delhi-ncr',
     bookingServiceTypeId: '1',
     image: '/assets/home-nurse-ambimed.png',
     seo: {
@@ -201,7 +203,8 @@ export const serviceLandings = [
     ],
   },
   {
-    slug: 'mother-baby',
+    slug: 'mother-baby-care',
+    region: 'delhi-ncr',
     bookingServiceTypeId: '3',
     image: '/assets/mother-baby-care-ambimed.png',
     seo: {
@@ -268,6 +271,7 @@ export const serviceLandings = [
   },
   {
     slug: 'geriatric-care',
+    region: 'delhi-ncr',
     bookingServiceTypeId: '6',
     image: '/assets/geriatric-care-ambimed.png',
     seo: {
@@ -332,12 +336,42 @@ export const serviceLandings = [
   },
 ]
 
-/** Lookup by URL slug */
+/** Lookup by URL slug (non-regional entries only) */
 export function getServiceLandingBySlug(slug) {
-  return serviceLandings.find((s) => s.slug === slug) ?? null
+  return serviceLandings.find((s) => s.slug === slug && !s.region) ?? null
 }
 
-/** All slugs for static generation & sitemap */
+/** Redirect legacy /services/{slug} URLs to regional paths when applicable */
+export function getRegionalServiceRedirectPath(slug) {
+  const landing = serviceLandings.find((s) => s.slug === slug && s.region)
+  return landing ? getServiceLandingUrlPath(landing) : null
+}
+
+export function getServiceLandingBySlugAndRegion(slug, region) {
+  return serviceLandings.find((s) => s.slug === slug && s.region === region) ?? null
+}
+
+/** Public URL path for a landing (no origin) */
+export function getServiceLandingUrlPath(landing) {
+  if (landing.region) {
+    return `/services/${landing.slug}/${landing.region}`
+  }
+  return `/services/${landing.slug}`
+}
+
+/** Slugs for /services/[slug] static generation (excludes regional landings) */
 export function getAllServiceSlugs() {
-  return serviceLandings.map((s) => s.slug)
+  return serviceLandings.filter((s) => !s.region).map((s) => s.slug)
+}
+
+/** Params for /services/[slug]/[region] static generation */
+export function getAllRegionalServiceParams() {
+  return serviceLandings
+    .filter((s) => s.region)
+    .map((s) => ({ slug: s.slug, region: s.region }))
+}
+
+/** URL path segments for sitemap (e.g. home-nurse/delhi-ncr) */
+export function getAllServiceUrlPaths() {
+  return serviceLandings.map((s) => (s.region ? `${s.slug}/${s.region}` : s.slug))
 }

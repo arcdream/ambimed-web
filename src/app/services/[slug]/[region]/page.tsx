@@ -1,0 +1,48 @@
+import { notFound } from 'next/navigation'
+import { ServiceLandingPage } from '@/components/service-landing/ServiceLandingPage'
+import { config } from '@/data/config'
+import { getAllRegionalServiceParams, getServiceLandingBySlugAndRegion } from '@/data/serviceLandings'
+import { buildServiceLandingJsonLd, getServiceLandingCanonicalUrl } from '@/lib/serviceLandingRoute'
+export async function generateStaticParams() {
+  return getAllRegionalServiceParams()
+}
+
+export async function generateMetadata({ params }: { params: Promise<{ slug: string; region: string }> }) {
+  const { slug, region } = await params
+  const landing = getServiceLandingBySlugAndRegion(slug, region)
+  if (!landing) return { title: 'Service Not Found' }
+
+  const url = getServiceLandingCanonicalUrl(landing)
+
+  return {
+    title: landing.seo.title,
+    description: landing.seo.description,
+    keywords: landing.seo.keywords,
+    alternates: { canonical: url },
+    openGraph: {
+      title: landing.seo.title,
+      description: landing.seo.description,
+      url,
+      type: 'website',
+      images: [{ url: `${config.siteUrl}${landing.image}`, alt: landing.hero.title }],    },
+  }
+}
+
+export default async function RegionalServiceLandingRoute({
+  params,
+}: {
+  params: Promise<{ slug: string; region: string }>
+}) {
+  const { slug, region } = await params
+  const landing = getServiceLandingBySlugAndRegion(slug, region)
+  if (!landing) notFound()
+
+  const jsonLd = buildServiceLandingJsonLd(landing)
+
+  return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <ServiceLandingPage landing={landing} />
+    </>
+  )
+}

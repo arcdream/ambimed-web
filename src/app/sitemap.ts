@@ -1,13 +1,13 @@
 import type { MetadataRoute } from 'next'
 import { config } from '@/data/config'
 import { isLoginAndBookingDisabled } from '@/lib/featureFlags'
-import { getAllServiceSlugs } from '@/data/serviceLandings'
+import { getAllServiceUrlPaths } from '@/data/serviceLandings'
 import { getAllPostsMeta } from '@/lib/blog/posts'
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = config.siteUrl
   const posts = getAllPostsMeta()
-  const serviceSlugs = getAllServiceSlugs()
+  const servicePaths = getAllServiceUrlPaths()
 
   const staticRoutes: MetadataRoute.Sitemap = [
     { url: base, changeFrequency: 'weekly', priority: 1 },
@@ -24,8 +24,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/privacy-policy`, changeFrequency: 'monthly', priority: 0.6 },
   ]
 
-  const serviceRoutes: MetadataRoute.Sitemap = serviceSlugs.map((slug) => ({
-    url: `${base}/services/${slug}`,
+  const serviceRoutes: MetadataRoute.Sitemap = servicePaths.map((path) => ({
+    url: `${base}/services/${path}`,
     changeFrequency: 'monthly',
     priority: 0.9,
   }))

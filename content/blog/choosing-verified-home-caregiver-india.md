@@ -74,4 +74,4 @@ Modern home healthcare should be easy to book and easy to monitor. Look for prov
 - Visit updates and caregiver tracking
 - Booking history and support when you need help
 
-When you are ready, [book home care online with Ambimed](/app/booking) or explore our [caregiver services](/services/caregiver-assistant) to learn more about how we support families across India.
+When you are ready, [book home care online with Ambimed](/app/booking) or explore our [caregiver services](/services/caregiver-assistant/delhi-ncr) to learn more about how we support families across India.
