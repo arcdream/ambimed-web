@@ -9,7 +9,7 @@ export const serviceLandings = [
     bookingServiceTypeId: '5',
     image: '/assets/home-caregiver-ambimed.png',
     seo: {
-      title: 'Professional Caregiver Services at Home | Ambimed Healthcare',
+      title: 'Professional Caregiver Services for Home in Delhi NCR | Ambimed',
       description:
         'Book verified caregiver assistants for elder care at home. Personal care, companionship, mobility help & medication reminders. Background-checked professionals across India.',
       keywords:
@@ -141,7 +141,7 @@ export const serviceLandings = [
     bookingServiceTypeId: '1',
     image: '/assets/home-nurse-ambimed.png',
     seo: {
-      title: 'Home Nursing Services | Skilled Nurses at Home | Ambimed',
+      title: 'Best Home Nursing Services in Delhi NCR |Hire Nurse for Home',
       description:
         'Professional home nursing for post-surgery care, wound dressing, IV therapy & palliative support. Skilled, verified nurses across major Indian cities. Book online.',
       keywords:
@@ -208,7 +208,7 @@ export const serviceLandings = [
     bookingServiceTypeId: '3',
     image: '/assets/mother-baby-care-ambimed.png',
     seo: {
-      title: 'Mother & Baby Care at Home | Ambimed Healthcare',
+      title: 'Mother & Baby Care Service Home in Delhi NCR | Ambimed',
       description:
         'Postnatal care, newborn support & mother wellness at home. Experienced caregivers for recovery, feeding support & baby care. Book trusted care across India.',
       keywords:
@@ -275,7 +275,7 @@ export const serviceLandings = [
     bookingServiceTypeId: '6',
     image: '/assets/geriatric-care-ambimed.png',
     seo: {
-      title: 'Geriatric Care at Home | Ambimed Healthcare',
+      title: 'Professional care for geriatric patients at home Delhi NCR',
       description:
         'Professional geriatric care at home — daily assistance, mobility support, medication reminders, and companionship for senior citizens.',
       keywords: 'geriatric care, elderly care at home, senior care India, Ambimed geriatric',
