@@ -29,10 +29,10 @@ It also saves time for families coordinating care from another city or while at 
 
 Ambimed offers home healthcare across several categories:
 
-- [Caregiver & attendant](/services/caregiver-assistant) — daily living support for elders
-- [Home nurse](/services/home-nurse) — clinical nursing at home
+- [Caregiver & attendant](/services/caregiver-assistant/delhi-ncr) — daily living support for elders
+- [Home nurse](/services/home-nurse/delhi-ncr) — clinical nursing at home
 - [Physiotherapy](/services/physiotherapy) — recovery and mobility sessions
-- [Mother & baby care](/services/mother-baby) — support for new parents
+- [Mother & baby care](/services/mother-baby-care/delhi-ncr) — support for new parents
 
 Select the service that matches your loved one’s needs. If you are unsure, our team can guide you via the [contact section](/#contact).
 

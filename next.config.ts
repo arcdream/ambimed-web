@@ -11,6 +11,35 @@ const nextConfig: NextConfig = {
     NEXT_PUBLIC_SUPABASE_URL: supabaseUrl,
     NEXT_PUBLIC_SUPABASE_ANON_KEY: supabaseAnonKey,
   },
+  async redirects() {
+    return [
+      {
+        source: '/services/home-nurse',
+        destination: '/services/home-nurse/delhi-ncr',
+        permanent: true,
+      },
+      {
+        source: '/services/caregiver-assistant',
+        destination: '/services/caregiver-assistant/delhi-ncr',
+        permanent: true,
+      },
+      {
+        source: '/services/mother-baby',
+        destination: '/services/mother-baby-care/delhi-ncr',
+        permanent: true,
+      },
+      {
+        source: '/services/mother-baby/delhi-ncr',
+        destination: '/services/mother-baby-care/delhi-ncr',
+        permanent: true,
+      },
+      {
+        source: '/services/geriatric-care',
+        destination: '/services/geriatric-care/delhi-ncr',
+        permanent: true,
+      },
+    ]
+  },
 }
 
 export default nextConfig

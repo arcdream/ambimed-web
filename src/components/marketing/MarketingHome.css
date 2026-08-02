@@ -170,7 +170,7 @@
   font-family: var(--home-font);
 }
 
-/* —— Service landing pages (e.g. /services/home-nurse) —— */
+/* —— Service landing pages (e.g. /services/home-nurse/delhi-ncr) —— */
 .marketing-home.svc-landing .svc-hero-title {
   font-family: var(--home-font);
   font-size: clamp(2.25rem, 5vw, 3rem);

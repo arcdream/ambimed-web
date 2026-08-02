@@ -1,16 +1,17 @@
 /**
  * SEO service landing pages — one entry per service.
- * URL: /services/{slug}
+ * URL: /services/{slug} or /services/{slug}/{region}
  */
 export const serviceLandings = [
   {
     slug: 'caregiver-assistant',
+    region: 'delhi-ncr',
     bookingServiceTypeId: '5',
     image: '/assets/home-caregiver-ambimed.png',
     seo: {
-      title: 'Professional Caregiver Services at Home | Ambimed Healthcare',
+      title: 'Professional Caregiver Services for Home in Delhi NCR | Ambimed',
       description:
-        'Book verified caregiver assistants for elder care at home. Personal care, companionship, mobility help & medication reminders. Background-checked professionals across India.',
+        'Hire verified professional patient caregivers in Delhi NCR for elderly care, bedridden patients, recovery care and daily living assistance at home.',
       keywords:
         'caregiver services, elder care at home, home caregiver India, senior care assistant, Ambimed caregiver',
     },
@@ -136,12 +137,13 @@ export const serviceLandings = [
   },
   {
     slug: 'home-nurse',
+    region: 'delhi-ncr',
     bookingServiceTypeId: '1',
     image: '/assets/home-nurse-ambimed.png',
     seo: {
-      title: 'Home Nursing Services | Skilled Nurses at Home | Ambimed',
+      title: 'Best Home Nursing Services in Delhi NCR |Hire Nurse for Home',
       description:
-        'Professional home nursing for post-surgery care, wound dressing, IV therapy & palliative support. Skilled, verified nurses across major Indian cities. Book online.',
+        'Book professional home nursing services in Delhi NCR. Certified nurses for post-surgery care, injections, wound dressing, elderly care & medical support at home.',
       keywords:
         'home nurse, nursing care at home, home nursing India, post surgery nurse, palliative care at home',
     },
@@ -201,13 +203,14 @@ export const serviceLandings = [
     ],
   },
   {
-    slug: 'mother-baby',
+    slug: 'mother-baby-care',
+    region: 'delhi-ncr',
     bookingServiceTypeId: '3',
     image: '/assets/mother-baby-care-ambimed.png',
     seo: {
-      title: 'Mother & Baby Care at Home | Ambimed Healthcare',
+      title: 'Mother & Baby Care Service Home in Delhi NCR | Ambimed',
       description:
-        'Postnatal care, newborn support & mother wellness at home. Experienced caregivers for recovery, feeding support & baby care. Book trusted care across India.',
+        'Hire professional mother and newborn baby care services in Delhi NCR. Experienced caregivers for postnatal recovery and newborn assistance at home.',
       keywords:
         'mother baby care, postnatal care at home, newborn care India, japa nanny, maternity care at home',
     },
@@ -268,12 +271,13 @@ export const serviceLandings = [
   },
   {
     slug: 'geriatric-care',
+    region: 'delhi-ncr',
     bookingServiceTypeId: '6',
     image: '/assets/geriatric-care-ambimed.png',
     seo: {
-      title: 'Geriatric Care at Home | Ambimed Healthcare',
+      title: 'Professional care for geriatric patients at home Delhi NCR',
       description:
-        'Professional geriatric care at home — daily assistance, mobility support, medication reminders, and companionship for senior citizens.',
+        'Hire professional geriatric care services for elderly at home in Delhi NCR. We have trained caregivers for daily assistance, mobility support, and wellbeing monitoring with walking, oral feeding and medication. Companionship.',
       keywords: 'geriatric care, elderly care at home, senior care India, Ambimed geriatric',
     },
     hero: {
@@ -332,12 +336,42 @@ export const serviceLandings = [
   },
 ]
 
-/** Lookup by URL slug */
+/** Lookup by URL slug (non-regional entries only) */
 export function getServiceLandingBySlug(slug) {
-  return serviceLandings.find((s) => s.slug === slug) ?? null
+  return serviceLandings.find((s) => s.slug === slug && !s.region) ?? null
 }
 
-/** All slugs for static generation & sitemap */
+/** Redirect legacy /services/{slug} URLs to regional paths when applicable */
+export function getRegionalServiceRedirectPath(slug) {
+  const landing = serviceLandings.find((s) => s.slug === slug && s.region)
+  return landing ? getServiceLandingUrlPath(landing) : null
+}
+
+export function getServiceLandingBySlugAndRegion(slug, region) {
+  return serviceLandings.find((s) => s.slug === slug && s.region === region) ?? null
+}
+
+/** Public URL path for a landing (no origin) */
+export function getServiceLandingUrlPath(landing) {
+  if (landing.region) {
+    return `/services/${landing.slug}/${landing.region}`
+  }
+  return `/services/${landing.slug}`
+}
+
+/** Slugs for /services/[slug] static generation (excludes regional landings) */
 export function getAllServiceSlugs() {
-  return serviceLandings.map((s) => s.slug)
+  return serviceLandings.filter((s) => !s.region).map((s) => s.slug)
+}
+
+/** Params for /services/[slug]/[region] static generation */
+export function getAllRegionalServiceParams() {
+  return serviceLandings
+    .filter((s) => s.region)
+    .map((s) => ({ slug: s.slug, region: s.region }))
+}
+
+/** URL path segments for sitemap (e.g. home-nurse/delhi-ncr) */
+export function getAllServiceUrlPaths() {
+  return serviceLandings.map((s) => (s.region ? `${s.slug}/${s.region}` : s.slug))
 }
