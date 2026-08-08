@@ -64,7 +64,7 @@ export function WhyAmbimedPage() {
           <Reveal className="why-ambimed-intro" y={12}>
             <p>
               Ambimed exists to bring dependable, affordable healthcare to your home. Every service we
-              offer — elder care, physiotherapy, home nurses, mother &amp; baby care — is driven by a
+              offer — elder care, home nurses, mother &amp; baby care — is driven by a
               simple goal: to serve families and society with integrity and compassion.
             </p>
           </Reveal>

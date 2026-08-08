@@ -8,7 +8,6 @@ export const seoRedirects = {
   'home-caregiver': 'caregiver-services',
   'general-duty-assistant': 'caregiver-services',
   'home-attendant-services': 'caregiver-services',
-  'physiotherapist-at-home': 'home-physiotherapy-services',
 }
 
 export function getRedirectTarget(slug) {

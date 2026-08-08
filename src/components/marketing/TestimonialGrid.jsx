@@ -25,7 +25,7 @@ export const defaultTestimonials = [
   {
     name: 'Ramesh Kumar',
     city: 'Koramangala',
-    text: 'Home physiotherapy made recovery so much easier. The therapist was punctual, well-trained, and very effective.',
+    text: 'We arranged daily support for my father after a fall. The caregiver was patient, reliable, and helped him regain confidence at home.',
     rating: 5,
   },
   {

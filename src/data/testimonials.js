@@ -14,8 +14,8 @@
   {
   id: 2,
   name: 'Ramesh Kumar',
-  role: 'Physiotherapy client',
-  text: 'Home physiotherapy made recovery so much easier. The therapist was punctual, well-trained, and the sessions were very effective.',
+  role: 'Elder care client',
+  text: 'We arranged daily support for my father after a fall. The caregiver was patient, reliable, and helped him regain confidence at home.',
   rating: 5,
   },
   {

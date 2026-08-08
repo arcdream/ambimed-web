@@ -27,7 +27,7 @@ export function OurStoryPage() {
             </h1>
             <p className="our-story-subheading">Trusted care at your doorstep</p>
             <p className="our-story-text">
-              We bring trusted healthcare to your doorstep—elder care, physiotherapy, home nurses,
+              We bring trusted healthcare to your doorstep—elder care, home nurses,
               and mother &amp; baby care. Our mission is to make quality care accessible and affordable.
             </p>
             <p className="our-story-text">

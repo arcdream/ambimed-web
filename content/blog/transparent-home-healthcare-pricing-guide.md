@@ -28,7 +28,7 @@ Ambimed was built around this principle: families should see real numbers from o
 
 Home healthcare pricing in India typically depends on:
 
-- **Type of service** — caregiver, nurse, physiotherapist, or mother & baby care
+- **Type of service** — caregiver, nurse, or mother & baby care
 - **Shift length** — 8-hour, 12-hour, or 24-hour coverage
 - **Skill level** — basic attendant vs. trained nurse or specialist
 - **Duration** — short-term recovery vs. long-term elder care
@@ -50,7 +50,7 @@ A reputable agency will explain pricing on the website, in the app, or in a serv
 
 On our website and Android app, you can:
 
-1. Choose your service (home nurse, physiotherapy, elder care, and more)
+1. Choose your service (home nurse, elder care, and more)
 2. See catalogue rates and applicable discounts
 3. Confirm booking with a clear summary before care starts
 

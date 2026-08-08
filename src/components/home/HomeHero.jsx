@@ -27,7 +27,7 @@ export function HomeHero() {
             Trusted Home Healthcare Services in <span className="home-hero-highlight">Bangalore</span>
           </h1>
           <p className="home-hero-desc">
-            Certified nurses, caregivers, and physiotherapists at your doorstep. Background-verified professionals,
+            Certified nurses and caregivers at your doorstep. Background-verified professionals,
             transparent pricing, and care that starts within hours.
           </p>
           <div className="home-hero-actions">

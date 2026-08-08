@@ -13,7 +13,7 @@ export function Mission() {
           <h3 className="mission-subheading">Dependable care for families and communities</h3>
           <p className="mission-text">
             Ambimed exists to bring dependable, affordable healthcare to your home. Every service we
-            offer—elder care, physiotherapy, home nurses, mother & baby care—is driven by a simple
+            offer—elder care, home nurses, mother & baby care—is driven by a simple
             goal: to serve families and society with integrity and compassion.
           </p>
         </Reveal>

@@ -9,7 +9,7 @@ export function AreasWeServe() {
         <h2 className="section-title">Areas We Serve in Bangalore</h2>
         <p className="areas-serve-intro">
           Ambimed provides home healthcare across Bangalore and surrounding neighbourhoods.
-          Book a nurse, caregiver, or physiotherapist in your area.
+          Book a nurse or caregiver in your area.
         </p>
         <ul className="areas-serve-list">
           {bangaloreAreas.map((area) => (

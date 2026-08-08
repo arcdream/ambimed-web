@@ -41,7 +41,7 @@ export function Caregivers() {
             <li>Rigorous training and background checks</li>
             <li>Uniform and professional appearance</li>
             <li>Compassionate and respectful</li>
-            <li>Skilled in elder care, nursing, physio, and mother &amp; baby care</li>
+            <li>Skilled in elder care, nursing, and mother &amp; baby care</li>
           </ul>
         </Reveal>
 

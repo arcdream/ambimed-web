@@ -30,13 +30,6 @@ export const homepageCategories = [
     imageAlt: 'Ambimed caregiver supporting a new mother and newborn at home',
   },
   {
-    slug: 'home-physiotherapy-services',
-    title: 'Physiotherapy at Home',
-    description: 'Licensed physiotherapists for stroke recovery, post-surgery rehab, and mobility improvement.',
-    image: '/assets/service-physiotherapy.png',
-    imageAlt: 'Physiotherapist providing rehabilitation at home',
-  },
-  {
     slug: 'icu-care-at-home',
     title: 'ICU Care at Home',
     description: 'Critical care nurses, ventilator support, and 24/7 monitoring for seriously ill patients.',
@@ -67,7 +60,7 @@ export const bangaloreAreas = [
 ]
 
 export const homepageFaqs = [
-  { question: 'What home healthcare services does Ambimed offer in Bangalore?', answer: 'Ambimed offers home nursing, patient care, elder care, mother & baby care, physiotherapy, ICU care, and caregiver services across Bangalore. All professionals are verified and background-checked.' },
+  { question: 'What home healthcare services does Ambimed offer in Bangalore?', answer: 'Ambimed offers home nursing, patient care, elder care, mother & baby care, ICU care, and caregiver services across Bangalore. All professionals are verified and background-checked.' },
   { question: 'How quickly can a nurse or caregiver be arranged?', answer: 'For urgent requirements in Bangalore, we can often deploy a healthcare professional within 2–4 hours. Planned bookings can be scheduled in advance.' },
   { question: 'Are Ambimed nurses and caregivers verified?', answer: 'Yes. Every Ambimed professional undergoes identity verification, police background checks, reference checks, and skill assessment before deployment.' },
   { question: 'What is the cost of home nursing in Bangalore?', answer: 'Home nursing in Bangalore typically starts from ₹800–₹1,200 per shift depending on care complexity and shift duration. We provide transparent quotes before booking.' },
@@ -94,7 +87,5 @@ export const footerServiceLinks = [
   { slug: 'post-delivery-care', label: 'Post Delivery Care' },
   { slug: 'japa-care-services', label: 'Japa Care' },
   { slug: 'newborn-baby-care', label: 'Newborn Baby Care' },
-  { slug: 'home-physiotherapy-services', label: 'Physiotherapy' },
-  { slug: 'rehabilitation-at-home', label: 'Rehabilitation' },
   { slug: 'home-healthcare-services', label: 'Home Healthcare' },
 ]

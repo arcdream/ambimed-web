@@ -11,7 +11,7 @@ export function PricingPage() {
       <PageHero
         eyebrow="Plans & savings"
         title="Pricing"
-        description="Transparent tariffs for home nursing, caregiving, physiotherapy, and mother & baby care."
+        description="Transparent tariffs for home nursing, caregiving, and mother & baby care."
       />
       <ServicesPricingSection embedded />
     </MarketingPageShell>

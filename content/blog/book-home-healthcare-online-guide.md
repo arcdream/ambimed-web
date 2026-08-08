@@ -2,7 +2,7 @@
 title: "Book Home Healthcare Online: Web & App Guide for Families"
 slug: book-home-healthcare-online-guide
 date: "2026-02-28"
-description: "Step-by-step guide to booking nurses, caregivers, and physiotherapy at home using Ambimed's website or Android app with secure OTP login."
+description: "Step-by-step guide to booking nurses and caregivers at home using Ambimed's website or Android app with secure OTP login."
 tags:
   - booking
   - home healthcare
@@ -31,7 +31,6 @@ Ambimed offers home healthcare across several categories:
 
 - [Caregiver & attendant](/services/caregiver-assistant/delhi-ncr) — daily living support for elders
 - [Home nurse](/services/home-nurse/delhi-ncr) — clinical nursing at home
-- [Physiotherapy](/services/physiotherapy) — recovery and mobility sessions
 - [Mother & baby care](/services/mother-baby-care/delhi-ncr) — support for new parents
 
 Select the service that matches your loved one’s needs. If you are unsure, our team can guide you via the [contact section](/#contact).
