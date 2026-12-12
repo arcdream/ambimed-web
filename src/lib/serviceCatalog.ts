@@ -5,9 +5,11 @@ import { serviceLandings } from '@/data/serviceLandings'
 const PRICING_ACCENTS = ['teal', 'rose', 'violet', 'amber'] as const
 const PRICING_ALL_ACCENTS = [...PRICING_ACCENTS, 'blue'] as const
 
+/** Booking service types hidden from the public site (e.g. discontinued offerings) */
+export const EXCLUDED_BOOKING_SERVICE_TYPE_IDS = new Set(['2'])
+
 const PRICING_ACCENT_BY_SERVICE_ID: Record<string, PricingAccent> = {
   '1': 'blue',
-  '2': 'blue',
   '3': 'rose',
   '5': 'teal',
   '6': 'amber',
@@ -23,10 +25,13 @@ function getPricingAccent(serviceId: string, index: number): PricingAccent {
 /** Stable URL paths for existing service landing pages */
 const LEGACY_PATH_BY_SERVICE_ID: Record<string, string> = {
   '1': 'home-nurse/delhi-ncr',
-  '2': 'physiotherapy',
   '3': 'mother-baby-care/delhi-ncr',
   '5': 'caregiver-assistant/delhi-ncr',
   '6': 'geriatric-care/delhi-ncr',
+}
+
+function isPublicService(service: Pick<Service, 'id'>): boolean {
+  return !EXCLUDED_BOOKING_SERVICE_TYPE_IDS.has(service.id)
 }
 
 const PREVIEW_IMAGE_BY_SERVICE_ID = Object.fromEntries(
@@ -139,6 +144,7 @@ function buildTiers(subtypes: ServiceSubtype[], discountPct: number): PricingTie
 
 export function buildPricingPlans(services: Service[], discountPct: number): PricingPlan[] {
   return services
+    .filter(isPublicService)
     .filter((s) => s.subtypes?.length)
     .map((service, index) => {
       const tiers = buildTiers(service.subtypes ?? [], discountPct)
@@ -168,7 +174,7 @@ export function buildPricingPlans(services: Service[], discountPct: number): Pri
 }
 
 export function buildServiceNavLinks(services: Service[]): ServiceNavLink[] {
-  return services.map((service) => {
+  return services.filter(isPublicService).map((service) => {
     const path = getServicePath(service)
     return {
       id: service.id,

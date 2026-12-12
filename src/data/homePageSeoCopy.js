@@ -28,9 +28,8 @@ export const homeSeoArticle = {
       image: '/assets/service-elder-care.png',
       imageAlt: 'Ambimed caregiver monitoring blood pressure for an elderly patient at home',
       paragraphs: [
-        'Our service lines reflect how families actually live. **Elder care** focuses on dignity, mobility, medication reminders, and companionship. **Physiotherapy at home** supports post-operative rehab, chronic pain, and stiffness — planned around your space and schedule.',
-        '**Home nurses** bring wound care, injections, vitals monitoring, and discharge recovery support. **Mother and baby care** offers gentle assistance during postpartum — newborn handling, feeding support, and recovery for the mother.',
-        'Explore each service on this page and book online. Unsure which option fits? Our team helps you choose a starting point before you confirm a visit.',
+        'Our service lines reflect how families actually live. **Elder care** focuses on dignity, mobility, medication reminders, and companionship. **Home nurses** bring wound care, injections, vitals monitoring, and discharge recovery support.',
+        '**Mother and baby care** offers gentle assistance during postpartum — newborn handling, feeding support, and recovery for the mother. Explore each service on this page and book online. Unsure which option fits? Our team helps you choose a starting point before you confirm a visit.',
       ],
     },
     {
@@ -48,11 +47,11 @@ export const homeSeoArticle = {
       id: 'coverage-and-next-steps',
       heading: 'How to get started',
       layout: 'text-right',
-      image: '/assets/service-physiotherapy.png',
-      imageAlt: 'Elderly woman booking home healthcare services on her phone at home',
+      image: '/assets/home-caregiver-ambimed.png',
+      imageAlt: 'Family booking home healthcare services on a phone at home',
       paragraphs: [
         'We serve multiple cities; availability can vary by locality and visit type. Use phone, WhatsApp, or email in our contact section for **practical guidance on lead times** and service coverage at your address.',
-        'Getting started is straightforward: **choose a service**, pick a time window, and confirm your booking. For complex needs — multiple weekly visits, combined nursing and physio, or ongoing elder support — a short conversation helps us align skills and billing with your goals.',
+        'Getting started is straightforward: **choose a service**, pick a time window, and confirm your booking. For complex needs — multiple weekly visits, combined nursing and caregiving, or ongoing elder support — a short conversation helps us align skills and billing with your goals.',
       ],
     },
   ],

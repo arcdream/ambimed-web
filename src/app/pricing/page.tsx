@@ -4,7 +4,7 @@ import { config } from '@/data/config'
 
 export const metadata: Metadata = {
   title: 'Pricing | Ambimed Healthcare',
-  description: 'Transparent home healthcare pricing for nursing, caregiving, physiotherapy, and mother & baby care.',
+  description: 'Transparent home healthcare pricing for nursing, caregiving, and mother & baby care.',
   alternates: { canonical: `${config.siteUrl}/pricing` },
 }
 

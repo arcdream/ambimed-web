@@ -14,10 +14,10 @@ export const caregiverShowcase = [
   {
     id: 'rajesh',
     name: 'Rajesh',
-    role: 'Physiotherapist',
+    role: 'Geriatric Care Specialist',
     experience: '5 yrs experience',
-    specialty: 'Mobility rehab & stroke recovery',
-    photo: '/assets/service-physiotherapy.png',
+    specialty: 'Mobility support & daily living assistance',
+    photo: '/assets/service-elder-care.png',
   },
   {
     id: 'meena',
